@@ -1,0 +1,1 @@
+HTML, CSS, JavaScript, Bootstrap 5, Flask (Render or Localhost), Postgres on Supabase, etc.
